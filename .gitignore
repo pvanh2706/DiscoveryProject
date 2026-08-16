@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------
+# Dữ liệu Jira thật — TUYỆT ĐỐI KHÔNG commit.
+# Chứa token, email, số điện thoại và thông tin khách hàng.
+# ---------------------------------------------------------------
+data/*.json
+data/*.csv
+!data/README.md
+
+# ---------------------------------------------------------------
+# Báo cáo sinh tự động. Đã mask nhưng vẫn còn tên khách hàng,
+# tên nhân viên và diễn biến nghiệp vụ -> không commit.
+# Chạy lại tool để sinh lại.
+# ---------------------------------------------------------------
+output/
+docs/discovery/discovery-summary.md
+docs/discovery/discovery-worst-cases.md
+docs/discovery/scoring-method.md
+
+# ---------------------------------------------------------------
+# .NET
+# ---------------------------------------------------------------
+bin/
+obj/
+*.user
+*.suo
+.vs/
